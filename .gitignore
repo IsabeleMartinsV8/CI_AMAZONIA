@@ -1,0 +1,10 @@
+*.log
+*.bin
+*.bit
+*.rpt
+*.jou
+*.str
+_xmsgs/
+xilinx_isim/
+build/
+Unidade_1/poky/

@@ -1,0 +1,33 @@
+21-licoes-para-o-seculo-21-Yuval-Noah-Harari.pdf
+a-proxima-onda.pdf
+As_48_leis_do_poder_Robert_Greene.pdf
+blue2.pdf
+blue.pdf
+dokumen.pub_a-etica-protestante-e-o-espirito-do-capitalismo.pdf
+dokumen.pub_sociologia-6nbsped-978-972-31-1075-3.pdf
+Dopamina_ a Molécula do Desejo - Daniel Z. Lieberman.pdf
+Fingersmith.pdf
+manifestocomunista - Marx.pdf
+p. 247 - 261 - Ricardo_Antunes_-_Os_sentidos_do_trabalho.pdf
+Paper Towns - Preview-Paper-Towns-by-John-Green.pdf
+pdfcoffee.com_chiavenato-administraao-nos-novos-tempos-pdf-free-1.pdf
+Quebrando-o-Habito-de-ser-Voce-Mesmo.pdf
+Diretórios de web
+lembretes.txt
+WACAD000-VERSIONCTRL
+WACAD0012-DOCKER
+WACAD001-HTML
+WACAD002-CSS
+WACAD003-JAVASCRIPT
+WACAD004-DOM
+WACAD006-BOOTSTRAP
+WACAD007-NODE
+WACAD008-TYPESCRIPT
+WACAD009-EXPRESS
+WACAD010-DATA_BASE
+WACAD011-COOKIES
+WACAD013-APIS
+WACAD014-REACT
+WACAD015-GERENCIAMENTO-ESTADO
+WACAD016-TESTE-SOFTWARE
+WACAD017-CI_CD
