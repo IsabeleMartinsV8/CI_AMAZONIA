@@ -1,5 +1,5 @@
 // DEF HEAD MODULE
-module MooreState101(
+module moore_detector_sequential_101(
     input logic clk,
     input logic ctrl_rst,
     input logic data_in,
