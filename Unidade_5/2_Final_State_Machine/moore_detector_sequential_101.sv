@@ -15,12 +15,12 @@ module MooreState101(
         S3 = 4'b1000            // DETECTOU 101 (GOAL)   
     } states_t;
 
-    states_t current_state = S0;
-    states_t next_state = S0;
+    states_t current_state, next_state;
 
     // UPDATE CURRENT STATE
-    always_ff @( posedge clk or posedge ctrl_rst ) begin 
-        if (ctrl_rst) begin
+    // Change on clock edge or negative edge of reset
+    always_ff @( posedge clk or negedge ctrl_rst ) begin 
+        if (!ctrl_rst) begin
             current_state <= S0;
         end else begin
             current_state <=next_state;
@@ -34,19 +34,23 @@ module MooreState101(
         unique case (current_state)
 
             S0: begin
-                next_state = (data_in) ? S1 : S0; 
+                if(data_in == 1'b1) next_state = S1;
+                else next_state = S0; 
             end
 
             S1: begin
-                next_state = (data_in) ? S1 : S2;
+                if(data_in == 1'b0) next_state = S2;
+                else next_state = S1;
             end
 
             S2: begin
-                next_state = (data_in) ? S3 : S0;
+                if(data_in == 1'b1) next_state = S3;
+                else next_state = S0;
             end
 
             S3: begin
-                next_state = (data_in) ? S1 : S2;
+                if(data_in == 1'b1) next_state = S1;
+                else next_state = S2;
             end
 
             default: begin
